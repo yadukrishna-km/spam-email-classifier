@@ -1,0 +1,5 @@
+Model: SVM
+Accuracy: 0.9000
+Precision: 1.0000
+Recall: 0.8000
+F1: 0.8889

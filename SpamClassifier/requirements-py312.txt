@@ -1,0 +1,12 @@
+# Python 3.12+ compatible dependencies (Windows friendly).
+# Use this file if `requirements.txt` tries to build old versions from source.
+
+scikit-learn==1.4.0
+pandas==2.3.2
+numpy==1.26.4
+nltk==3.9.2
+streamlit==1.56.0
+matplotlib==3.10.6
+seaborn==0.13.2
+joblib==1.5.2
+Pillow==10.3.0
